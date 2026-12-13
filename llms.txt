@@ -1,0 +1,13 @@
+# Theo Sudeene — Official KDP Book Catalog
+> Explore books, workbooks, and practical guides by Theo Sudeene, available on Amazon KDP.
+Author: Theo Sudeene
+Amazon Author Store: https://www.amazon.com/stores/Theo-Sudeene/author/B0HR76L39F?ref=ap_rdr&shoppingPortalEnabled=true&ccs_id=f4d96c09-85c4-477e-8725-a249ad014010
+Catalog URL: https://sudeene09.github.io/kdp-book-hub/
+
+## Sample KDP Book Title: A Practical Step-by-Step Guide
+- ASIN: B0HRK13VNP
+- Amazon Link: https://www.amazon.com/dp/B0HRK13VNP
+- Genre: Non-Fiction / Workbook
+- Target Audience: Beginners, students, and lifelong learners
+- Summary: A clear, actionable guide designed to help readers master practical skills step by step.
+- Topics: practical workbook, step-by-step guide, self-paced learning

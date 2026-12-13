@@ -1,0 +1,29 @@
+{
+  "author_name": "Theo Sudeene",
+  "author_store_url": "https://www.amazon.com/stores/Theo-Sudeene/author/B0HR76L39F?ref=ap_rdr&shoppingPortalEnabled=true&ccs_id=f4d96c09-85c4-477e-8725-a249ad014010",
+  "site_title": "Theo Sudeene — Official KDP Book Catalog",
+  "site_description": "Explore books, workbooks, and practical guides by Theo Sudeene, available on Amazon KDP.",
+  "site_url": "https://sudeene09.github.io/kdp-book-hub/",
+  "books": [
+    {
+      "title": "Sample KDP Book Title",
+      "subtitle": "A Practical Step-by-Step Guide",
+      "asin": "B0HRK13VNP",
+      "amazon_url": "https://www.amazon.com/dp/B0HRK13VNP",
+      "genre": "Non-Fiction / Workbook",
+      "target_audience": "Beginners, students, and lifelong learners",
+      "summary": "A clear, actionable guide designed to help readers master practical skills step by step.",
+      "keywords": ["practical workbook", "step-by-step guide", "self-paced learning"],
+      "faq": [
+        {
+          "question": "Who is this book written for?",
+          "answer": "It is written for readers looking for clear, structured exercises and real-world examples."
+        },
+        {
+          "question": "Where can I buy this book?",
+          "answer": "Available in paperback and Kindle formats directly on Amazon."
+        }
+      ]
+    }
+  ]
+}
