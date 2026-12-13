@@ -1,0 +1,43 @@
+{
+  "author_name": "Theo Sudeene",
+  "author_store_url": "https://www.amazon.com/stores/Theo-Sudeene/author/B0HR76L39F",
+  "site_title": "Theo Sudeene — Official KDP Book Catalog",
+  "site_description": "Explore books, workbooks, and practical guides by Theo Sudeene, available on Amazon KDP.",
+  "site_url": "https://sudeene09.github.io/",
+  "books": [
+    {
+      "title": "First Book Title",
+      "subtitle": "First Book Subtitle",
+      "asin": "B0HRK13VNP",
+      "amazon_url": "https://www.amazon.com/dp/B0HRK13VNP",
+      "image_url": "images/b0hrk13vnp.jpg",
+      "genre": "Non-Fiction / Workbook",
+      "target_audience": "Your target readers",
+      "summary": "Your 2-3 sentence summary for B0HRK13VNP.",
+      "keywords": ["keyword 1", "keyword 2", "keyword 3"],
+      "faq": [
+        {
+          "question": "Who is this book written for?",
+          "answer": "Describe the ideal reader and what problem it solves."
+        }
+      ]
+    },
+    {
+      "title": "Second Book Title",
+      "subtitle": "Second Book Subtitle",
+      "asin": "B0HQ2F1BTF",
+      "amazon_url": "https://www.amazon.com/dp/B0HQ2F1BTF",
+      "image_url": "images/b0hq2f1btf.jpg",
+      "genre": "Book Genre",
+      "target_audience": "Your target readers",
+      "summary": "Your 2-3 sentence summary for B0HQ2F1BTF.",
+      "keywords": ["keyword 1", "keyword 2", "keyword 3"],
+      "faq": [
+        {
+          "question": "What will readers learn or get from this book?",
+          "answer": "Describe the main takeaway or value of B0HQ2F1BTF."
+        }
+      ]
+    }
+  ]
+}
