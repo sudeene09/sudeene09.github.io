@@ -2,40 +2,62 @@
   "author_name": "Theo Sudeene",
   "author_store_url": "https://www.amazon.com/stores/Theo-Sudeene/author/B0HR76L39F",
   "site_title": "Theo Sudeene — Official KDP Book Catalog",
-  "site_description": "Explore books, workbooks, and practical guides by Theo Sudeene, available on Amazon KDP.",
+  "site_description": "Explore coloring journals, mindfulness workbooks, and children's storybooks by Theo Sudeene, available on Amazon KDP.",
   "site_url": "https://sudeene09.github.io/",
   "books": [
     {
-      "title": "First Book Title",
-      "subtitle": "First Book Subtitle",
-      "asin": "B0HRK13VNP",
-      "amazon_url": "https://www.amazon.com/dp/B0HRK13VNP",
-      "image_url": "images/b0hrk13vnp.jpg",
-      "genre": "Non-Fiction / Workbook",
-      "target_audience": "Your target readers",
-      "summary": "Your 2-3 sentence summary for B0HRK13VNP.",
-      "keywords": ["keyword 1", "keyword 2", "keyword 3"],
+      "title": "The Quiet Mind",
+      "subtitle": "A Coloring & Journaling Book for Teens: A Teen’s Guide to Unplugging, Coloring, and Finding Peace",
+      "asin": "B0HRJQJB92",
+      "amazon_url": "https://www.amazon.com/dp/B0HRJQJB92",
+      "image_url": "b0hrk13vnp.jpeg",
+      "genre": "Mindfulness / Coloring & Activity Journal",
+      "target_audience": "Children and teens seeking screen-free relaxation",
+      "summary": "A calming screen-free coloring and guided journaling companion designed to help young readers unplug, process emotions, reduce everyday stress, and build mindfulness through creative expression.",
+      "keywords": [
+        "mindfulness coloring book for teens",
+        "guided journal for anxiety and stress relief",
+        "screen-free activities for kids and teens",
+        "calming art therapy workbook",
+        "relaxation coloring journal for youth",
+        "self-care gift for teens and kids"
+      ],
       "faq": [
         {
-          "question": "Who is this book written for?",
-          "answer": "Describe the ideal reader and what problem it solves."
+          "question": "Who is The Quiet Mind written for?",
+          "answer": "It is designed for children and teens looking for a peaceful, screen-free way to unwind through coloring and reflective journaling."
+        },
+        {
+          "question": "What is included inside The Quiet Mind?",
+          "answer": "The book combines soothing coloring pages with simple, approachable journaling prompts that encourage mindfulness, emotional calm, and creative focus."
         }
       ]
     },
     {
-      "title": "Second Book Title",
-      "subtitle": "Second Book Subtitle",
+      "title": "One More Story, Please!",
+      "subtitle": "Heartwarming Bedtime & Read-Aloud Stories for Curious Young Minds",
       "asin": "B0HQ2F1BTF",
       "amazon_url": "https://www.amazon.com/dp/B0HQ2F1BTF",
-      "image_url": "images/b0hq2f1btf.jpg",
-      "genre": "Book Genre",
-      "target_audience": "Your target readers",
-      "summary": "Your 2-3 sentence summary for B0HQ2F1BTF.",
-      "keywords": ["keyword 1", "keyword 2", "keyword 3"],
+      "image_url": "b0hq2f1btf.jpg",
+      "genre": "Children's Fiction / Bedtime Storybook",
+      "target_audience": "Children ages 3–10, parents, and early readers",
+      "summary": "An imaginative collection of engaging stories crafted for bedtime routines, family read-aloud time, and early independent reading for children ages 3 to 10.",
+      "keywords": [
+        "bedtime stories for kids ages 3-10",
+        "read aloud storybook for children",
+        "short stories for early readers",
+        "family bedtime book for toddlers and kids",
+        "illustrated children's story collection",
+        "gift book for young readers ages 3 to 10"
+      ],
       "faq": [
         {
-          "question": "What will readers learn or get from this book?",
-          "answer": "Describe the main takeaway or value of B0HQ2F1BTF."
+          "question": "What age group is One More Story, Please! best suited for?",
+          "answer": "It is written for children ages 3 to 10, making it ideal both for parents reading aloud at bedtime and for early readers practicing on their own."
+        },
+        {
+          "question": "Where can I buy One More Story, Please!?",
+          "answer": "It is available directly on Amazon KDP (ASIN: B0HQ2F1BTF) in paperback and Kindle formats."
         }
       ]
     }
