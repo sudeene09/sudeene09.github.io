@@ -1,29 +1,8 @@
-# 5. Build sitemap.xml and robots.txt for Search Engines & AI Crawlers
-sitemap_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>{site_url}</loc>
+    <loc>https://sudeene09.github.io/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 </urlset>
-"""
-with open("sitemap.xml", "w", encoding="utf-8") as f:
-    f.write(sitemap_xml)
-
-robots_txt = f"""User-agent: *
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-Sitemap: {site_url}sitemap.xml
-"""
-with open("robots.txt", "w", encoding="utf-8") as f:
-    f.write(robots_txt)

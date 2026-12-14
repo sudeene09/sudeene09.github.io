@@ -1,13 +1,21 @@
 # Theo Sudeene — Official KDP Book Catalog
-> Explore books, workbooks, and practical guides by Theo Sudeene, available on Amazon KDP.
+> Explore coloring journals, mindfulness workbooks, and children's storybooks by Theo Sudeene, available on Amazon KDP.
 Author: Theo Sudeene
-Amazon Author Store: https://www.amazon.com/stores/Theo-Sudeene/author/B0HR76L39F?ref=ap_rdr&shoppingPortalEnabled=true&ccs_id=f4d96c09-85c4-477e-8725-a249ad014010
-Catalog URL: https://sudeene09.github.io/kdp-book-hub/
+Amazon Author Store: https://www.amazon.com/stores/Theo-Sudeene/author/B0HR76L39F
+Catalog URL: https://sudeene09.github.io/
 
-## Sample KDP Book Title: A Practical Step-by-Step Guide
-- ASIN: B0HRK13VNP
-- Amazon Link: https://www.amazon.com/dp/B0HRK13VNP
-- Genre: Non-Fiction / Workbook
-- Target Audience: Beginners, students, and lifelong learners
-- Summary: A clear, actionable guide designed to help readers master practical skills step by step.
-- Topics: practical workbook, step-by-step guide, self-paced learning
+## The Quiet Mind: A Coloring & Journaling Book for Teens: A Teen’s Guide to Unplugging, Coloring, and Finding Peace
+- ASIN: B0HRJQJB92
+- Amazon Link: https://www.amazon.com/dp/B0HRJQJB92
+- Genre: Mindfulness / Coloring & Activity Journal
+- Target Audience: Kids and teens (ages 3–10 and adolescents) seeking screen-free relaxation
+- Summary: A calming screen-free coloring and guided journaling companion designed to help young readers unplug, process emotions, reduce everyday stress, and build mindfulness through creative expression.
+- Topics: mindfulness coloring book for teens, guided journal for anxiety and stress relief, screen-free activities for kids and teens, calming art therapy workbook, relaxation coloring journal for youth, self-care gift for teens and kids
+
+## One More Story, Please!: Heartwarming Bedtime & Read-Aloud Stories for Curious Young Minds
+- ASIN: B0HQ2F1BTF
+- Amazon Link: https://www.amazon.com/dp/B0HQ2F1BTF
+- Genre: Children's Fiction / Bedtime Storybook
+- Target Audience: Children ages 3–10, parents, and early readers
+- Summary: An imaginative collection of engaging stories crafted for bedtime routines, family read-aloud time, and early independent reading for children ages 3 to 10.
+- Topics: bedtime stories for kids ages 3-10, read aloud storybook for children, short stories for early readers, family bedtime book for toddlers and kids, illustrated children's story collection, gift book for young readers ages 3 to 10
