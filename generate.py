@@ -58,9 +58,12 @@ for position, book in enumerate(books, start=1):
     )
     metadata = " · ".join(
         esc(value)
-        for value in (book["category"], ", ".join(book["format"]), book["language"])
+        for value in (book["category"], ", ".join(book["format"]))
         if value
     )
+    description_display = description if description else "Not provided"
+    language_display = esc(book["language"]) if book["language"] else "Not provided"
+    url_display = amazon_url if amazon_url else "Not provided"
     amazon_link = (
         f'<a class="btn" href="{amazon_url}" target="_blank" rel="noopener sponsored" '
         f'itemprop="url" aria-label="View {title} on Amazon">View on Amazon '
@@ -81,7 +84,14 @@ for position, book in enumerate(books, start=1):
         <p class="book-number">Book {position}</p>
         <h2 itemprop="name">{title}</h2>
         {f'<p class="meta">{metadata}</p>' if metadata else ''}
-        {f'<p itemprop="description">{description}</p>' if description else ''}
+        <dl class="book-data">
+          <dt>Description</dt>
+          <dd itemprop="description">{description_display}</dd>
+          <dt>URL</dt>
+          <dd>{f'<a href="{url_display}" target="_blank" rel="noopener sponsored" itemprop="url">{url_display}</a>' if amazon_url else url_display}</dd>
+          <dt>Language</dt>
+          <dd itemprop="inLanguage">{language_display}</dd>
+        </dl>
         <div class="faq-list">{faq_items}</div>
         {amazon_link}
         {identifier}
@@ -211,6 +221,10 @@ index_html = f"""<!DOCTYPE html>
     h2 {{ margin: 0; font-size: clamp(1.55rem, 3vw, 2.15rem); line-height: 1.2; letter-spacing: -0.025em; }}
     .subtitle {{ color: var(--muted); margin: 8px 0 16px; font-weight: 600; }}
     .meta {{ font-size: 0.94rem; }}
+    .book-data {{ display: grid; grid-template-columns: 86px 1fr; gap: 6px 12px; margin: 14px 0 18px; }}
+    .book-data dt {{ font-weight: 800; }}
+    .book-data dd {{ margin: 0; min-width: 0; overflow-wrap: anywhere; }}
+    .book-data dd a {{ color: #1d4ed8; }}
     .tags {{ margin: 14px 0 18px; }}
     .tag {{ display: inline-block; margin: 0 6px 6px 0; padding: 4px 9px; border-radius: 999px; background: #eef2ff; color: #3730a3; font-size: 0.78rem; }}
     .faq-list {{ display: grid; gap: 8px; margin: 18px 0; }}
@@ -239,7 +253,7 @@ index_html = f"""<!DOCTYPE html>
     <main>
       <div class="search">
         <label for="book-search">Search the book catalog</label>
-        <input id="book-search" type="search" placeholder="Search by title, category, or description">
+        <input id="book-search" type="search" placeholder="Search by title, category, description, URL, or language">
         <p id="search-count" class="search-count" aria-live="polite">{len(books)} books</p>
       </div>
 {"".join(cards)}
@@ -306,8 +320,8 @@ for book in books:
         llms_lines.append(f"- Amazon Link: {book['amazon_url']}")
     if book["category"]:
         llms_lines.append(f"- Category: {book['category']}")
-    if book["description"]:
-        llms_lines.append(f"- Description: {book['description']}")
+    llms_lines.append(f"- Description: {book['description'] or 'Not provided'}")
+    llms_lines.append(f"- Language: {book['language'] or 'Not provided'}")
     llms_lines.append(f"- Cover image: {book['cover_image'] or 'Not provided'}")
     llms_lines.append("")
 (ROOT / "llms.txt").write_text("\n".join(llms_lines), encoding="utf-8")
