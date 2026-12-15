@@ -1,21 +1,53 @@
 # Theo Sudeene — Official KDP Book Catalog
-> Explore coloring journals, mindfulness workbooks, and children's storybooks by Theo Sudeene, available on Amazon KDP.
+> Explore books by Theo Sudeene, including children's storybooks, coloring books, puzzles, workbooks, and journals.
 Author: Theo Sudeene
 Amazon Author Store: https://www.amazon.com/stores/Theo-Sudeene/author/B0HR76L39F
 Catalog URL: https://sudeene09.github.io/
+Machine-readable catalog: https://sudeene09.github.io/data/books.json
 
-## The Quiet Mind: A Coloring & Journaling Book for Teens: A Teen’s Guide to Unplugging, Coloring, and Finding Peace
-- ASIN: B0HRJQJB92
-- Amazon Link: https://www.amazon.com/dp/B0HRJQJB92
-- Genre: Mindfulness / Coloring & Activity Journal
-- Target Audience: Children and teens seeking screen-free relaxation
-- Summary: A calming screen-free coloring and guided journaling companion designed to help young readers unplug, process emotions, reduce everyday stress, and build mindfulness through creative expression.
-- Topics: mindfulness coloring book for teens, guided journal for anxiety and stress relief, screen-free activities for kids and teens, calming art therapy workbook, relaxation coloring journal for youth, self-care gift for teens and kids
+## Festive Christmas Magic
+- Cover image: Not provided
 
-## One More Story, Please!: Heartwarming Bedtime & Read-Aloud Stories for Curious Young Minds
+## How NOT to Freeze Your Knees!
+- Cover image: Not provided
+
+## 21 Things Before 21
+- Cover image: Not provided
+
+## Wild Nature Trivia
+- Cover image: Not provided
+
+## Thriving Indoors
+- Cover image: Not provided
+
+## My First ABC-123 Coloring Book
+- ASIN: B0HQCBZVKD
+- Amazon Link: https://www.amazon.com/dp/B0HQCBZVKD
+- Cover image: Not provided
+
+## One More Story, Please!
 - ASIN: B0HQ2F1BTF
 - Amazon Link: https://www.amazon.com/dp/B0HQ2F1BTF
-- Genre: Children's Fiction / Bedtime Storybook
-- Target Audience: Children ages 3–10, parents, and early readers
-- Summary: An imaginative collection of engaging stories crafted for bedtime routines, family read-aloud time, and early independent reading for children ages 3 to 10.
-- Topics: bedtime stories for kids ages 3-10, read aloud storybook for children, short stories for early readers, family bedtime book for toddlers and kids, illustrated children's story collection, gift book for young readers ages 3 to 10
+- Category: Children's Fiction / Bedtime Storybook
+- Description: An imaginative collection of engaging stories crafted for bedtime routines, family read-aloud time, and early independent reading for children ages 3 to 10.
+- Cover image: images/books/book-007.jpg
+
+## Focus & Flow
+- ASIN: B0HRK13VNP
+- Amazon Link: https://www.amazon.com/dp/B0HRK13VNP
+- Cover image: Not provided
+
+## The Quiet Mind
+- ASIN: B0HRJQJB92
+- Amazon Link: https://www.amazon.com/dp/B0HRJQJB92
+- Category: Mindfulness / Coloring & Activity Journal
+- Description: A calming screen-free coloring and guided journaling companion designed to help young readers unplug, process emotions, reduce everyday stress, and build mindfulness through creative expression.
+- Cover image: images/books/book-009.jpg
+
+## The Ultimate Christmas Puzzle & Activity Book for Kids
+- ASIN: B0HRFXTDLJ
+- Amazon Link: https://www.amazon.com/dp/B0HRFXTDLJ
+- Cover image: Not provided
+
+## Office Notes Book
+- Cover image: Not provided

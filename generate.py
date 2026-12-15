@@ -4,15 +4,24 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent
-with (ROOT / "Books.json").open(encoding="utf-8") as source:
+with (ROOT / "data" / "books.json").open(encoding="utf-8") as source:
     catalog = json.load(source)
 
-author_name = catalog["author_name"]
-author_store_url = catalog["author_store_url"]
-site_title = catalog["site_title"]
-site_description = catalog["site_description"]
-site_url = catalog["site_url"].rstrip("/") + "/"
+author_name = catalog["author"]
+author_store_url = catalog["author_store"]
+site_title = "Theo Sudeene — Official KDP Book Catalog"
+site_description = (
+    "Explore books by Theo Sudeene, including children's storybooks, "
+    "coloring books, puzzles, workbooks, and journals."
+)
+site_url = "https://sudeene09.github.io/"
 books = catalog["books"]
+social_image = next(
+    (site_url + book["cover_image"] for book in books if book["cover_image"]),
+    "",
+)
+with (ROOT / "Books.json").open(encoding="utf-8") as source:
+    legacy_books = {book["title"]: book for book in json.load(source)["books"]}
 
 
 def esc(value):
@@ -25,19 +34,11 @@ item_list = []
 
 for position, book in enumerate(books, start=1):
     title = esc(book["title"])
-    subtitle = esc(book["subtitle"])
-    genre = esc(book["genre"])
-    audience = esc(book["target_audience"])
-    summary = esc(book["summary"])
-    asin = esc(book["asin"])
+    description = esc(book["description"])
+    asin = book["asin"]
     amazon_url = esc(book["amazon_url"])
-    image_url = esc(site_url + book["image_url"])
-    image_path = esc(book["image_url"])
-
-    tags = "".join(
-        f'<span class="tag">{esc(keyword)}</span>'
-        for keyword in book["keywords"]
-    )
+    image_path = esc(book["cover_image"])
+    legacy = legacy_books.get(book["title"], {})
     faq_items = "".join(
         (
             '<div class="faq-item">'
@@ -45,30 +46,45 @@ for position, book in enumerate(books, start=1):
             f'<p>{esc(faq["answer"])}</p>'
             "</div>"
         )
-        for faq in book["faq"]
+        for faq in legacy.get("faq", [])
     )
 
-    width, height = (1024, 765) if asin == "B0HQ2F1BTF" else (1824, 2336)
     loading = "eager" if position == 1 else "lazy"
+    cover = (
+        f'<img src="{image_path}" alt="{esc(book["cover_image_alt"])}" '
+        f'loading="{loading}" decoding="async" itemprop="image">'
+        if image_path
+        else '<p class="cover-missing">Cover image not yet available</p>'
+    )
+    metadata = " · ".join(
+        esc(value)
+        for value in (book["category"], ", ".join(book["format"]), book["language"])
+        if value
+    )
+    amazon_link = (
+        f'<a class="btn" href="{amazon_url}" target="_blank" rel="noopener sponsored" '
+        f'itemprop="url" aria-label="View {title} on Amazon">View on Amazon '
+        '<span aria-hidden="true">&rarr;</span></a>'
+        if amazon_url
+        else '<p class="unlisted">Amazon link not yet provided</p>'
+    )
+    identifier = (
+        f'<meta itemprop="identifier" content="{esc(asin)}">' if asin else ""
+    )
     cards.append(
         f"""
     <article class="book-card" itemscope itemtype="https://schema.org/Book">
       <div class="cover">
-        <img src="{image_path}" alt="{title} book cover"
-             width="{width}" height="{height}" loading="{loading}"
-             decoding="async" itemprop="image">
+        {cover}
       </div>
       <div class="book-details">
         <p class="book-number">Book {position}</p>
         <h2 itemprop="name">{title}</h2>
-        <p class="subtitle" itemprop="description">{subtitle}</p>
-        <p class="meta"><strong>Category:</strong> {genre}<br><strong>Best for:</strong> {audience}</p>
-        <p itemprop="abstract">{summary}</p>
-        <div class="tags" aria-label="Topics">{tags}</div>
+        {f'<p class="meta">{metadata}</p>' if metadata else ''}
+        {f'<p itemprop="description">{description}</p>' if description else ''}
         <div class="faq-list">{faq_items}</div>
-        <a class="btn" href="{amazon_url}" target="_blank" rel="noopener sponsored"
-           itemprop="url" aria-label="View {title} on Amazon">View on Amazon <span aria-hidden="true">&rarr;</span></a>
-        <meta itemprop="identifier" content="{asin}">
+        {amazon_link}
+        {identifier}
       </div>
     </article>
 """
@@ -83,20 +99,21 @@ for position, book in enumerate(books, start=1):
                 "name": book["title"],
                 "author": {
                     "@type": "Person",
-                    "name": author_name,
+                    "name": book["author"],
                     "url": author_store_url,
                 },
-                "genre": book["genre"],
-                "description": book["summary"],
-                "image": site_url + book["image_url"],
-                "url": book["amazon_url"],
-                "identifier": book["asin"],
-                "keywords": ", ".join(book["keywords"]),
+                **({"genre": book["category"]} if book["category"] else {}),
+                **({"description": book["description"]} if book["description"] else {}),
+                **({"image": site_url + book["cover_image"]} if book["cover_image"] else {}),
+                **({"url": book["amazon_url"]} if book["amazon_url"] else {}),
+                **({"identifier": asin} if asin else {}),
+                "inLanguage": book["language"],
+                "publisher": {"@type": "Organization", "name": book["publisher"]},
             },
         }
     )
 
-    for faq in book["faq"]:
+    for faq in legacy.get("faq", []):
         all_faqs.append(
             {
                 "@type": "Question",
@@ -130,8 +147,11 @@ structured_data = [
         "name": "Theo Sudeene KDP Book Catalog",
         "itemListElement": item_list,
     },
-    {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": all_faqs},
 ]
+if all_faqs:
+    structured_data.append(
+        {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": all_faqs}
+    )
 
 index_html = f"""<!DOCTYPE html>
 <html lang="en">
@@ -148,11 +168,11 @@ index_html = f"""<!DOCTYPE html>
   <meta property="og:title" content="{esc(site_title)}">
   <meta property="og:description" content="{esc(site_description)}">
   <meta property="og:url" content="{esc(site_url)}">
-  <meta property="og:image" content="{esc(site_url + books[0]["image_url"])}">
+  {f'<meta property="og:image" content="{esc(social_image)}">' if social_image else ''}
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{esc(site_title)}">
   <meta name="twitter:description" content="{esc(site_description)}">
-  <meta name="twitter:image" content="{esc(site_url + books[0]["image_url"])}">
+  {f'<meta name="twitter:image" content="{esc(social_image)}">' if social_image else ''}
   <script type="application/ld+json">{json.dumps(structured_data, ensure_ascii=False)}</script>
   <style>
     :root {{
@@ -178,9 +198,15 @@ index_html = f"""<!DOCTYPE html>
       background: var(--card); border: 1px solid var(--line); border-radius: 16px;
       padding: 28px; margin-bottom: 28px; box-shadow: 0 8px 28px rgba(27, 39, 64, 0.07);
     }}
-    .cover {{ display: flex; align-items: center; }}
+    .cover {{ display: flex; align-items: center; justify-content: center; min-height: 120px; }}
     .cover img {{ width: 100%; height: auto; max-height: 430px; object-fit: contain; border-radius: 8px; }}
+    .cover-missing {{ color: var(--muted); font-style: italic; text-align: center; }}
     .book-details {{ min-width: 0; }}
+    .search {{ margin: 0 auto 24px; max-width: 680px; }}
+    .search label {{ display: block; font-weight: 700; margin-bottom: 6px; }}
+    .search input {{ width: 100%; padding: 12px; border: 1px solid var(--line); border-radius: 8px; font: inherit; }}
+    .search-count {{ color: var(--muted); margin: 6px 0 0; font-size: 0.9rem; }}
+    .book-card[hidden] {{ display: none; }}
     .book-number {{ color: #a16207; font-size: 0.82rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.12em; margin: 0 0 4px; }}
     h2 {{ margin: 0; font-size: clamp(1.55rem, 3vw, 2.15rem); line-height: 1.2; letter-spacing: -0.025em; }}
     .subtitle {{ color: var(--muted); margin: 8px 0 16px; font-weight: 600; }}
@@ -208,39 +234,55 @@ index_html = f"""<!DOCTYPE html>
       <h1>{esc(site_title)}</h1>
       <p>{esc(site_description)}</p>
       <p class="author-link"><a class="btn-secondary" href="{esc(author_store_url)}" target="_blank" rel="noopener">Visit Theo Sudeene's Amazon Author Store &rarr;</a></p>
+      <p><a href="data/books.json">View the machine-readable JSON catalog</a></p>
     </header>
     <main>
+      <div class="search">
+        <label for="book-search">Search the book catalog</label>
+        <input id="book-search" type="search" placeholder="Search by title, category, or description">
+        <p id="search-count" class="search-count" aria-live="polite">{len(books)} books</p>
+      </div>
 {"".join(cards)}
     </main>
     <footer><p>&copy; Theo Sudeene. Published by Amazon KDP.</p></footer>
   </div>
+  <script>
+    const searchInput = document.getElementById("book-search");
+    const searchCount = document.getElementById("search-count");
+    const bookCards = [...document.querySelectorAll(".book-card")];
+    searchInput.addEventListener("input", () => {{
+      const query = searchInput.value.trim().toLowerCase();
+      let visible = 0;
+      for (const card of bookCards) {{
+        const matches = card.textContent.toLowerCase().includes(query);
+        card.hidden = !matches;
+        if (matches) visible += 1;
+      }}
+      searchCount.textContent = `${{visible}} book${{visible === 1 ? "" : "s"}}`;
+    }});
+  </script>
 </body>
 </html>
 """
 
+index_html = "\n".join(line.rstrip() for line in index_html.splitlines()) + "\n"
 (ROOT / "index.html").write_text(index_html, encoding="utf-8")
 
 sitemap_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>{esc(site_url)}</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>{catalog["catalog_updated"]}</lastmod>
+  </url>
+  <url>
+    <loc>{esc(site_url + "data/books.json")}</loc>
+    <lastmod>{catalog["catalog_updated"]}</lastmod>
   </url>
 </urlset>
 """
 (ROOT / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
 
 robots_txt = f"""User-agent: *
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Google-Extended
 Allow: /
 
 Sitemap: {site_url}sitemap.xml
@@ -253,19 +295,19 @@ llms_lines = [
     f"Author: {author_name}",
     f"Amazon Author Store: {author_store_url}",
     f"Catalog URL: {site_url}",
+    f"Machine-readable catalog: {site_url}data/books.json",
     "",
 ]
 for book in books:
-    llms_lines.extend(
-        [
-            f"## {book['title']}: {book['subtitle']}",
-            f"- ASIN: {book['asin']}",
-            f"- Amazon Link: {book['amazon_url']}",
-            f"- Genre: {book['genre']}",
-            f"- Target Audience: {book['target_audience']}",
-            f"- Summary: {book['summary']}",
-            f"- Topics: {', '.join(book['keywords'])}",
-            "",
-        ]
-    )
+    llms_lines.append(f"## {book['title']}")
+    if book["asin"]:
+        llms_lines.append(f"- ASIN: {book['asin']}")
+    if book["amazon_url"]:
+        llms_lines.append(f"- Amazon Link: {book['amazon_url']}")
+    if book["category"]:
+        llms_lines.append(f"- Category: {book['category']}")
+    if book["description"]:
+        llms_lines.append(f"- Description: {book['description']}")
+    llms_lines.append(f"- Cover image: {book['cover_image'] or 'Not provided'}")
+    llms_lines.append("")
 (ROOT / "llms.txt").write_text("\n".join(llms_lines), encoding="utf-8")
