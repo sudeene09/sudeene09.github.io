@@ -56,6 +56,10 @@
     h2 { margin: 0; font-size: clamp(1.55rem, 3vw, 2.15rem); line-height: 1.2; letter-spacing: -0.025em; }
     .subtitle { color: var(--muted); margin: 8px 0 16px; font-weight: 600; }
     .meta { font-size: 0.94rem; }
+    .book-data { display: grid; grid-template-columns: 86px 1fr; gap: 6px 12px; margin: 14px 0 18px; }
+    .book-data dt { font-weight: 800; }
+    .book-data dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+    .book-data dd a { color: #1d4ed8; }
     .tags { margin: 14px 0 18px; }
     .tag { display: inline-block; margin: 0 6px 6px 0; padding: 4px 9px; border-radius: 999px; background: #eef2ff; color: #3730a3; font-size: 0.78rem; }
     .faq-list { display: grid; gap: 8px; margin: 18px 0; }
@@ -84,7 +88,7 @@
     <main>
       <div class="search">
         <label for="book-search">Search the book catalog</label>
-        <input id="book-search" type="search" placeholder="Search by title, category, or description">
+        <input id="book-search" type="search" placeholder="Search by title, category, description, URL, or language">
         <p id="search-count" class="search-count" aria-live="polite">11 books</p>
       </div>
 
@@ -95,8 +99,15 @@
       <div class="book-details">
         <p class="book-number">Book 1</p>
         <h2 itemprop="name">Festive Christmas Magic</h2>
-        <p class="meta">English</p>
 
+        <dl class="book-data">
+          <dt>Description</dt>
+          <dd itemprop="description">Not provided</dd>
+          <dt>URL</dt>
+          <dd><a href="https://www.amazon.com/dp/B0HT8J3H5X" target="_blank" rel="noopener sponsored" itemprop="url">https://www.amazon.com/dp/B0HT8J3H5X</a></dd>
+          <dt>Language</dt>
+          <dd itemprop="inLanguage">English</dd>
+        </dl>
         <div class="faq-list"></div>
         <a class="btn" href="https://www.amazon.com/dp/B0HT8J3H5X" target="_blank" rel="noopener sponsored" itemprop="url" aria-label="View Festive Christmas Magic on Amazon">View on Amazon <span aria-hidden="true">&rarr;</span></a>
         <meta itemprop="identifier" content="B0HT8J3H5X">
@@ -110,8 +121,15 @@
       <div class="book-details">
         <p class="book-number">Book 2</p>
         <h2 itemprop="name">How NOT to Freeze Your Knees!</h2>
-        <p class="meta">English</p>
 
+        <dl class="book-data">
+          <dt>Description</dt>
+          <dd itemprop="description">Not provided</dd>
+          <dt>URL</dt>
+          <dd><a href="https://www.amazon.com/dp/B0HSKPW8G7" target="_blank" rel="noopener sponsored" itemprop="url">https://www.amazon.com/dp/B0HSKPW8G7</a></dd>
+          <dt>Language</dt>
+          <dd itemprop="inLanguage">English</dd>
+        </dl>
         <div class="faq-list"></div>
         <a class="btn" href="https://www.amazon.com/dp/B0HSKPW8G7" target="_blank" rel="noopener sponsored" itemprop="url" aria-label="View How NOT to Freeze Your Knees! on Amazon">View on Amazon <span aria-hidden="true">&rarr;</span></a>
         <meta itemprop="identifier" content="B0HSKPW8G7">
@@ -125,8 +143,15 @@
       <div class="book-details">
         <p class="book-number">Book 3</p>
         <h2 itemprop="name">21 Things Before 21</h2>
-        <p class="meta">English</p>
 
+        <dl class="book-data">
+          <dt>Description</dt>
+          <dd itemprop="description">Not provided</dd>
+          <dt>URL</dt>
+          <dd><a href="https://www.amazon.com/dp/B0HS67CHNG" target="_blank" rel="noopener sponsored" itemprop="url">https://www.amazon.com/dp/B0HS67CHNG</a></dd>
+          <dt>Language</dt>
+          <dd itemprop="inLanguage">English</dd>
+        </dl>
         <div class="faq-list"></div>
         <a class="btn" href="https://www.amazon.com/dp/B0HS67CHNG" target="_blank" rel="noopener sponsored" itemprop="url" aria-label="View 21 Things Before 21 on Amazon">View on Amazon <span aria-hidden="true">&rarr;</span></a>
         <meta itemprop="identifier" content="B0HS67CHNG">
@@ -140,8 +165,15 @@
       <div class="book-details">
         <p class="book-number">Book 4</p>
         <h2 itemprop="name">Wild Nature Trivia</h2>
-        <p class="meta">English</p>
 
+        <dl class="book-data">
+          <dt>Description</dt>
+          <dd itemprop="description">Not provided</dd>
+          <dt>URL</dt>
+          <dd><a href="https://www.amazon.com/dp/B0HRXCRHRZ" target="_blank" rel="noopener sponsored" itemprop="url">https://www.amazon.com/dp/B0HRXCRHRZ</a></dd>
+          <dt>Language</dt>
+          <dd itemprop="inLanguage">English</dd>
+        </dl>
         <div class="faq-list"></div>
         <a class="btn" href="https://www.amazon.com/dp/B0HRXCRHRZ" target="_blank" rel="noopener sponsored" itemprop="url" aria-label="View Wild Nature Trivia on Amazon">View on Amazon <span aria-hidden="true">&rarr;</span></a>
         <meta itemprop="identifier" content="B0HRXCRHRZ">
@@ -155,8 +187,15 @@
       <div class="book-details">
         <p class="book-number">Book 5</p>
         <h2 itemprop="name">Thriving Indoors</h2>
-        <p class="meta">English</p>
 
+        <dl class="book-data">
+          <dt>Description</dt>
+          <dd itemprop="description">Not provided</dd>
+          <dt>URL</dt>
+          <dd><a href="https://www.amazon.com/dp/B0HRSV7M4R" target="_blank" rel="noopener sponsored" itemprop="url">https://www.amazon.com/dp/B0HRSV7M4R</a></dd>
+          <dt>Language</dt>
+          <dd itemprop="inLanguage">English</dd>
+        </dl>
         <div class="faq-list"></div>
         <a class="btn" href="https://www.amazon.com/dp/B0HRSV7M4R" target="_blank" rel="noopener sponsored" itemprop="url" aria-label="View Thriving Indoors on Amazon">View on Amazon <span aria-hidden="true">&rarr;</span></a>
         <meta itemprop="identifier" content="B0HRSV7M4R">
@@ -170,8 +209,15 @@
       <div class="book-details">
         <p class="book-number">Book 6</p>
         <h2 itemprop="name">My First ABC-123 Coloring Book</h2>
-        <p class="meta">English</p>
 
+        <dl class="book-data">
+          <dt>Description</dt>
+          <dd itemprop="description">Not provided</dd>
+          <dt>URL</dt>
+          <dd><a href="https://www.amazon.com/dp/B0HQCBZVKD" target="_blank" rel="noopener sponsored" itemprop="url">https://www.amazon.com/dp/B0HQCBZVKD</a></dd>
+          <dt>Language</dt>
+          <dd itemprop="inLanguage">English</dd>
+        </dl>
         <div class="faq-list"></div>
         <a class="btn" href="https://www.amazon.com/dp/B0HQCBZVKD" target="_blank" rel="noopener sponsored" itemprop="url" aria-label="View My First ABC-123 Coloring Book on Amazon">View on Amazon <span aria-hidden="true">&rarr;</span></a>
         <meta itemprop="identifier" content="B0HQCBZVKD">
@@ -185,8 +231,15 @@
       <div class="book-details">
         <p class="book-number">Book 7</p>
         <h2 itemprop="name">One More Story, Please!</h2>
-        <p class="meta">Children&#x27;s Fiction / Bedtime Storybook · Paperback, Kindle · English</p>
-        <p itemprop="description">An imaginative collection of engaging stories crafted for bedtime routines, family read-aloud time, and early independent reading for children ages 3 to 10.</p>
+        <p class="meta">Children&#x27;s Fiction / Bedtime Storybook · Paperback, Kindle</p>
+        <dl class="book-data">
+          <dt>Description</dt>
+          <dd itemprop="description">An imaginative collection of engaging stories crafted for bedtime routines, family read-aloud time, and early independent reading for children ages 3 to 10.</dd>
+          <dt>URL</dt>
+          <dd><a href="https://www.amazon.com/dp/B0HQ2F1BTF" target="_blank" rel="noopener sponsored" itemprop="url">https://www.amazon.com/dp/B0HQ2F1BTF</a></dd>
+          <dt>Language</dt>
+          <dd itemprop="inLanguage">English</dd>
+        </dl>
         <div class="faq-list"></div>
         <a class="btn" href="https://www.amazon.com/dp/B0HQ2F1BTF" target="_blank" rel="noopener sponsored" itemprop="url" aria-label="View One More Story, Please! on Amazon">View on Amazon <span aria-hidden="true">&rarr;</span></a>
         <meta itemprop="identifier" content="B0HQ2F1BTF">
@@ -200,8 +253,15 @@
       <div class="book-details">
         <p class="book-number">Book 8</p>
         <h2 itemprop="name">Focus &amp; Flow</h2>
-        <p class="meta">English</p>
 
+        <dl class="book-data">
+          <dt>Description</dt>
+          <dd itemprop="description">Not provided</dd>
+          <dt>URL</dt>
+          <dd><a href="https://www.amazon.com/dp/B0HRK13VNP" target="_blank" rel="noopener sponsored" itemprop="url">https://www.amazon.com/dp/B0HRK13VNP</a></dd>
+          <dt>Language</dt>
+          <dd itemprop="inLanguage">English</dd>
+        </dl>
         <div class="faq-list"></div>
         <a class="btn" href="https://www.amazon.com/dp/B0HRK13VNP" target="_blank" rel="noopener sponsored" itemprop="url" aria-label="View Focus &amp; Flow on Amazon">View on Amazon <span aria-hidden="true">&rarr;</span></a>
         <meta itemprop="identifier" content="B0HRK13VNP">
@@ -215,8 +275,15 @@
       <div class="book-details">
         <p class="book-number">Book 9</p>
         <h2 itemprop="name">The Quiet Mind</h2>
-        <p class="meta">Mindfulness / Coloring &amp; Activity Journal · English</p>
-        <p itemprop="description">A calming screen-free coloring and guided journaling companion designed to help young readers unplug, process emotions, reduce everyday stress, and build mindfulness through creative expression.</p>
+        <p class="meta">Mindfulness / Coloring &amp; Activity Journal</p>
+        <dl class="book-data">
+          <dt>Description</dt>
+          <dd itemprop="description">A calming screen-free coloring and guided journaling companion designed to help young readers unplug, process emotions, reduce everyday stress, and build mindfulness through creative expression.</dd>
+          <dt>URL</dt>
+          <dd><a href="https://www.amazon.com/dp/B0HRJQJB92" target="_blank" rel="noopener sponsored" itemprop="url">https://www.amazon.com/dp/B0HRJQJB92</a></dd>
+          <dt>Language</dt>
+          <dd itemprop="inLanguage">English</dd>
+        </dl>
         <div class="faq-list"></div>
         <a class="btn" href="https://www.amazon.com/dp/B0HRJQJB92" target="_blank" rel="noopener sponsored" itemprop="url" aria-label="View The Quiet Mind on Amazon">View on Amazon <span aria-hidden="true">&rarr;</span></a>
         <meta itemprop="identifier" content="B0HRJQJB92">
@@ -230,8 +297,15 @@
       <div class="book-details">
         <p class="book-number">Book 10</p>
         <h2 itemprop="name">The Ultimate Christmas Puzzle &amp; Activity Book for Kids</h2>
-        <p class="meta">English</p>
 
+        <dl class="book-data">
+          <dt>Description</dt>
+          <dd itemprop="description">Not provided</dd>
+          <dt>URL</dt>
+          <dd><a href="https://www.amazon.com/dp/B0HRFXTDLJ" target="_blank" rel="noopener sponsored" itemprop="url">https://www.amazon.com/dp/B0HRFXTDLJ</a></dd>
+          <dt>Language</dt>
+          <dd itemprop="inLanguage">English</dd>
+        </dl>
         <div class="faq-list"></div>
         <a class="btn" href="https://www.amazon.com/dp/B0HRFXTDLJ" target="_blank" rel="noopener sponsored" itemprop="url" aria-label="View The Ultimate Christmas Puzzle &amp; Activity Book for Kids on Amazon">View on Amazon <span aria-hidden="true">&rarr;</span></a>
         <meta itemprop="identifier" content="B0HRFXTDLJ">
@@ -245,8 +319,15 @@
       <div class="book-details">
         <p class="book-number">Book 11</p>
         <h2 itemprop="name">Office Notes Book</h2>
-        <p class="meta">English</p>
 
+        <dl class="book-data">
+          <dt>Description</dt>
+          <dd itemprop="description">Not provided</dd>
+          <dt>URL</dt>
+          <dd><a href="https://www.amazon.com/dp/B0HRFV3LH2" target="_blank" rel="noopener sponsored" itemprop="url">https://www.amazon.com/dp/B0HRFV3LH2</a></dd>
+          <dt>Language</dt>
+          <dd itemprop="inLanguage">English</dd>
+        </dl>
         <div class="faq-list"></div>
         <a class="btn" href="https://www.amazon.com/dp/B0HRFV3LH2" target="_blank" rel="noopener sponsored" itemprop="url" aria-label="View Office Notes Book on Amazon">View on Amazon <span aria-hidden="true">&rarr;</span></a>
         <meta itemprop="identifier" content="B0HRFV3LH2">

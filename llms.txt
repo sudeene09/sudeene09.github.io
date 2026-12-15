@@ -8,31 +8,43 @@ Machine-readable catalog: https://sudeene09.github.io/data/books.json
 ## Festive Christmas Magic
 - ASIN: B0HT8J3H5X
 - Amazon Link: https://www.amazon.com/dp/B0HT8J3H5X
+- Description: Not provided
+- Language: English
 - Cover image: images/books/book-001.JPEG
 
 ## How NOT to Freeze Your Knees!
 - ASIN: B0HSKPW8G7
 - Amazon Link: https://www.amazon.com/dp/B0HSKPW8G7
+- Description: Not provided
+- Language: English
 - Cover image: images/books/book-002.JPEG
 
 ## 21 Things Before 21
 - ASIN: B0HS67CHNG
 - Amazon Link: https://www.amazon.com/dp/B0HS67CHNG
+- Description: Not provided
+- Language: English
 - Cover image: images/books/book-003.JPEG
 
 ## Wild Nature Trivia
 - ASIN: B0HRXCRHRZ
 - Amazon Link: https://www.amazon.com/dp/B0HRXCRHRZ
+- Description: Not provided
+- Language: English
 - Cover image: images/books/book-004.JPEG
 
 ## Thriving Indoors
 - ASIN: B0HRSV7M4R
 - Amazon Link: https://www.amazon.com/dp/B0HRSV7M4R
+- Description: Not provided
+- Language: English
 - Cover image: images/books/book-005.JPEG
 
 ## My First ABC-123 Coloring Book
 - ASIN: B0HQCBZVKD
 - Amazon Link: https://www.amazon.com/dp/B0HQCBZVKD
+- Description: Not provided
+- Language: English
 - Cover image: images/books/book-006.JPEG
 
 ## One More Story, Please!
@@ -40,11 +52,14 @@ Machine-readable catalog: https://sudeene09.github.io/data/books.json
 - Amazon Link: https://www.amazon.com/dp/B0HQ2F1BTF
 - Category: Children's Fiction / Bedtime Storybook
 - Description: An imaginative collection of engaging stories crafted for bedtime routines, family read-aloud time, and early independent reading for children ages 3 to 10.
+- Language: English
 - Cover image: images/books/book-007.jpg
 
 ## Focus & Flow
 - ASIN: B0HRK13VNP
 - Amazon Link: https://www.amazon.com/dp/B0HRK13VNP
+- Description: Not provided
+- Language: English
 - Cover image: images/books/book-008.JPEG
 
 ## The Quiet Mind
@@ -52,14 +67,19 @@ Machine-readable catalog: https://sudeene09.github.io/data/books.json
 - Amazon Link: https://www.amazon.com/dp/B0HRJQJB92
 - Category: Mindfulness / Coloring & Activity Journal
 - Description: A calming screen-free coloring and guided journaling companion designed to help young readers unplug, process emotions, reduce everyday stress, and build mindfulness through creative expression.
+- Language: English
 - Cover image: images/books/book-009.jpg
 
 ## The Ultimate Christmas Puzzle & Activity Book for Kids
 - ASIN: B0HRFXTDLJ
 - Amazon Link: https://www.amazon.com/dp/B0HRFXTDLJ
+- Description: Not provided
+- Language: English
 - Cover image: images/books/book-011.JPEG
 
 ## Office Notes Book
 - ASIN: B0HRFV3LH2
 - Amazon Link: https://www.amazon.com/dp/B0HRFV3LH2
+- Description: Not provided
+- Language: English
 - Cover image: images/books/book-012.JPEG
