@@ -1,65 +1,203 @@
 {
-  "author_name": "Theo Sudeene",
-  "author_store_url": "https://www.amazon.com/stores/Theo-Sudeene/author/B0HR76L39F",
-  "site_title": "Theo Sudeene — Official KDP Book Catalog",
-  "site_description": "Explore coloring journals, mindfulness workbooks, and children's storybooks by Theo Sudeene, available on Amazon KDP.",
-  "site_url": "https://sudeene09.github.io/",
+  "author": "Theo Sudeene",
+  "author_store": "https://www.amazon.com/stores/Theo-Sudeene/author/B0HR76L39F",
+  "website": "https://sudeene09.github.io",
+  "github_username": "sudeene09",
+  "catalog_updated": "2026-12-15",
   "books": [
     {
-      "title": "The Quiet Mind",
-      "subtitle": "A Coloring & Journaling Book for Teens: A Teen’s Guide to Unplugging, Coloring, and Finding Peace",
-      "asin": "B0HRJQJB92",
-      "amazon_url": "https://www.amazon.com/dp/B0HRJQJB92",
-      "image_url": "b0hrk13vnp.jpeg",
-      "genre": "Mindfulness / Coloring & Activity Journal",
-      "target_audience": "Children and teens seeking screen-free relaxation",
-      "summary": "A calming screen-free coloring and guided journaling companion designed to help young readers unplug, process emotions, reduce everyday stress, and build mindfulness through creative expression.",
-      "keywords": [
-        "mindfulness coloring book for teens",
-        "guided journal for anxiety and stress relief",
-        "screen-free activities for kids and teens",
-        "calming art therapy workbook",
-        "relaxation coloring journal for youth",
-        "self-care gift for teens and kids"
-      ],
-      "faq": [
-        {
-          "question": "Who is The Quiet Mind written for?",
-          "answer": "It is designed for children and teens looking for a peaceful, screen-free way to unwind through coloring and reflective journaling."
-        },
-        {
-          "question": "What is included inside The Quiet Mind?",
-          "answer": "The book combines soothing coloring pages with simple, approachable journaling prompts that encourage mindfulness, emotional calm, and creative focus."
-        }
-      ]
+      "id": "book-001",
+      "title": "Festive Christmas Magic",
+      "author": "Theo Sudeene",
+      "asin": "B0HT8J3H5X",
+      "amazon_url": "https://a.co/d/0c5f7TPN",
+      "cover_image": "images/books/book-001.JPEG",
+      "cover_image_alt": "Original cover for Festive Christmas Magic by Theo Sudeene",
+      "description": "Step into a winter wonderland of relaxation and creative expression. Designed to help you unwind during the busiest time of the year, this enchanting collection invites you to leave your worries behind, grab your favorite coloring tools, and escape into peaceful holiday serenity.",
+      "category": "Children's Coloring Books",
+      "format": [],
+      "language": "English",
+      "publisher": "Independently published",
+      "available": true,
+      "metadata_status": "ASIN, product link, description, category, format, and cover image need verification"
     },
     {
+      "id": "book-002",
+      "title": "How NOT to Freeze Your Knees!",
+      "author": "Theo Sudeene",
+      "asin": "B0HSKPW8G7",
+      "amazon_url": "https://a.co/d/0c0AMhIC",
+      "cover_image": "images/books/book-002.JPEG",
+      "cover_image_alt": "Original cover for How NOT to Freeze Your Knees! by Theo Sudeene",
+      "description": "Yeti is ready for a snow day! The only problem? He’s wearing tropical swim trunks, flip-flops, and taping hot pancakes to his chin to stay warm! Luckily, his best friend Leo is here to save the day (and Yeti's freezing knees).",
+      "category": "Children's Books",
+      "format": [],
+      "language": "English",
+      "publisher": "Independently published",
+      "available": true,
+      "metadata_status": "ASIN, product link, description, category, format, and cover image need verification"
+    },
+    {
+      "id": "book-003",
+      "title": "21 Things Before 21",
+      "author": "Theo Sudeene",
+      "asin": "B0HS67CHNG",
+      "amazon_url": "https://a.co/d/02ttlheQ",
+      "cover_image": "images/books/book-003.JPEG",
+      "cover_image_alt": "Original cover for 21 Things Before 21 by Theo Sudeene",
+      "description": "Nobody actually has their life completely figured out. Not your teachers, not your parents, and definitely not that influencer pretending to wake up at 5:00 AM to drink green juice.",
+      "category": "Teen Book",
+      "format": [],
+      "language": "English",
+      "publisher": "Independently published",
+      "available": true,
+      "metadata_status": "ASIN, product link, description, category, format, and cover image need verification"
+    },
+    {
+      "id": "book-004",
+      "title": "Wild Nature Trivia",
+      "author": "Theo Sudeene",
+      "asin": "B0HRXCRHRZ",
+      "amazon_url": "https://a.co/d/0aeMMg3E",
+      "cover_image": "images/books/book-004.JPEG",
+      "cover_image_alt": "Original cover for Wild Nature Trivia by Theo Sudeene",
+      "description": "Did you know wombats poop in cubes? Or that trees can \"talk\" to each other underground? Step into the wild, weird, and wonderful world of our planet with Wild Nature Trivia. Packed with bizarre animal adaptations, extreme weather anomalies, and astonishing plant superpowers, this visually engaging book is designed for curious minds of all ages.",
+      "category": "Trivia",
+      "format": [],
+      "language": "English",
+      "publisher": "Independently published",
+      "available": true,
+      "metadata_status": "ASIN, product link, description, category, format, and cover image need verification"
+    },
+    {
+      "id": "book-005",
+      "title": "Thriving Indoors",
+      "author": "Theo Sudeene",
+      "asin": "B0HRSV7M4R",
+      "amazon_url": "https://a.co/d/0i6wufPk",
+      "cover_image": "images/books/book-005.JPEG",
+      "cover_image_alt": "Original cover for Thriving Indoors by Theo Sudeene",
+      "description": "Turn Any Room Into a Lush Indoor Jungle—No \"Green Thumb\" Required!",
+      "category": "Plants",
+      "format": [],
+      "language": "English",
+      "publisher": "Independently published",
+      "available": true,
+      "metadata_status": "ASIN, product link, description, category, format, and cover image need verification"
+    },
+    {
+      "id": "book-006",
+      "title": "My First ABC-123 Coloring Book",
+      "author": "Theo Sudeene",
+      "asin": "B0HQCBZVKD",
+      "amazon_url": "https://www.amazon.com/dp/B0HQCBZVKD",
+      "cover_image": "images/books/book-006.JPEG",
+      "cover_image_alt": "Original cover for My First ABC-123 Coloring Book by Theo Sudeene",
+      "description": "Help your little one discover the alphabet with the ABC-123 Coloring Book for Kids! Packed with adorable animals and big, bold letters from A to Z, & 1 to 10 this engaging activity book is designed to spark early learning while providing hours of coloring fun.",
+      "category": "Children's Coloring Books",
+      "format": [],
+      "language": "English",
+      "publisher": "Independently published",
+      "available": true,
+      "metadata_status": "ASIN and Amazon URL verified; cover image, description, and format not supplied"
+    },
+    {
+      "id": "book-007",
       "title": "One More Story, Please!",
-      "subtitle": "Heartwarming Bedtime & Read-Aloud Stories for Curious Young Minds",
+      "author": "Theo Sudeene",
       "asin": "B0HQ2F1BTF",
       "amazon_url": "https://www.amazon.com/dp/B0HQ2F1BTF",
-      "image_url": "b0hq2f1btf.jpg",
-      "genre": "Children's Fiction / Bedtime Storybook",
-      "target_audience": "Children ages 3–10, parents, and early readers",
-      "summary": "An imaginative collection of engaging stories crafted for bedtime routines, family read-aloud time, and early independent reading for children ages 3 to 10.",
-      "keywords": [
-        "bedtime stories for kids ages 3-10",
-        "read aloud storybook for children",
-        "short stories for early readers",
-        "family bedtime book for toddlers and kids",
-        "illustrated children's story collection",
-        "gift book for young readers ages 3 to 10"
+      "cover_image": "images/books/book-007.JPEG",
+      "cover_image_alt": "Original cover for One More Story, Please! by Theo Sudeene",
+      "description": "Just five more minutes, please! Every parent knows the familiar plea when bedtime arrives. Enter a world of gentle comfort and sweet dreams with One More Story, Please! Bedtime Stories from Around the World.",
+      "category": "Children's Books",
+      "format": [
+        "Kindle eBook"
       ],
-      "faq": [
-        {
-          "question": "What age group is One More Story, Please! best suited for?",
-          "answer": "It is written for children ages 3 to 10, making it ideal both for parents reading aloud at bedtime and for early readers practicing on their own."
-        },
-        {
-          "question": "Where can I buy One More Story, Please!?",
-          "answer": "It is available directly on Amazon KDP (ASIN: B0HQ2F1BTF) in paperback and Kindle formats."
-        }
-      ]
+      "language": "English",
+      "publisher": "Independently published",
+      "available": true,
+      "metadata_status": "ASIN and Amazon URL verified; cover image and description not supplied"
+    },
+    {
+      "id": "book-008",
+      "title": "Focus & Flow",
+      "author": "Theo Sudeene",
+      "asin": "B0HRK13VNP",
+      "amazon_url": "https://www.amazon.com/dp/B0HRK13VNP",
+      "cover_image": "images/books/book-008.JPEG",
+      "cover_image_alt": "Original cover for Focus & Flow by Theo Sudeene",
+      "description": "Hit Pause on the Feed and Level Up Your Real Life.",
+      "category": "Teen Book",
+      "format": [
+        "Paperback"
+      ],
+      "language": "English",
+      "publisher": "Independently published",
+      "available": true,
+      "metadata_status": "ASIN and Amazon URL verified; cover image, description, and category not supplied"
+    },
+    {
+      "id": "book-010",
+      "title": "The Quiet Mind",
+      "author": "Theo Sudeene",
+      "asin": "B0HRJQJB92",
+      "amazon_url": "https://a.co/d/04EahR9r",
+      "cover_image": "images/books/book-010.JPEG",
+      "cover_image_alt": "Original cover for The Quiet Mind by Theo Sudeene",
+      "description": "The Quiet Mind is an aesthetic coloring book and guided journal designed specifically for teens.",
+      "category": "Teen Book",
+      "format": [
+        "Paperback"
+      ],
+      "language": "English",
+      "publisher": "Independently published",
+      "available": true,
+      "metadata_status": "Paperback format known; ASIN, product link, description, category, and cover image need verification"
+    },
+    {
+      "id": "book-011",
+      "title": "The Ultimate Christmas Puzzle & Activity Book for Kids",
+      "author": "Theo Sudeene",
+      "asin": "B0HRFXTDLJ",
+      "amazon_url": "https://www.amazon.com/dp/B0HRFXTDLJ",
+      "cover_image": "images/books/book-011.JPEG",
+      "cover_image_alt": "Original cover for The Ultimate Christmas Puzzle & Activity Book for Kids by Theo Sudeene",
+      "description": "Looking for the ultimate screen-free holiday activity book to keep kids and families entertained all winter long? The Ultimate Christmas Puzzle & Activity Book is packed with over 40 pages of engaging, holiday-themed challenges designed",
+      "category": "Children's Activity Books",
+      "format": [
+        "Paperback"
+      ],
+      "language": "English",
+      "publisher": "Independently published",
+      "available": true,
+      "metadata_status": "ASIN and Amazon URL verified; cover image and description not supplied"
+    },
+    {
+      "id": "book-012",
+      "title": "Office Notes Book",
+      "author": "Theo Sudeene",
+      "asin": "B0HRFV3LH2",
+      "amazon_url": "https://a.co/d/0bhOayY1",
+      "cover_image": "images/books/book-012.JPEG",
+      "cover_image_alt": "Original cover for Office Notes Book by Theo Sudeene",
+      "description": "monthly planner and notebook designed for busy professionals. Created specifically for office use, it combines a structured, undated 5-week monthly calendar with spacious, lined note pages below—giving you the freedom to start any time.",
+      "category": "",
+      "format": [],
+      "language": "English",
+      "publisher": "Independently published",
+      "available": true,
+      "metadata_status": "ASIN, product link, description, category, format, and cover image need verification"
     }
+  ],
+  "unassigned_asins_for_verification": [
+    "B0HRFV3LH2",
+    "B0HR86DDD4",
+    "B0HR3D1922"
+  ],
+  "asset_notes": [
+    "No original cover image files or image URLs were available when this catalog was generated.",
+    "Add original cover files to the repository and then populate each book's cover_image field with its GitHub Pages-relative path.",
+    "Do not assign unassigned ASINs to titles until each match is confirmed."
   ]
 }
