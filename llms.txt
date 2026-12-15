@@ -6,18 +6,28 @@ Catalog URL: https://sudeene09.github.io/
 Machine-readable catalog: https://sudeene09.github.io/data/books.json
 
 ## Festive Christmas Magic
+- ASIN: B0HT8J3H5X
+- Amazon Link: https://www.amazon.com/dp/B0HT8J3H5X
 - Cover image: images/books/book-001.JPEG
 
 ## How NOT to Freeze Your Knees!
+- ASIN: B0HSKPW8G7
+- Amazon Link: https://www.amazon.com/dp/B0HSKPW8G7
 - Cover image: images/books/book-002.JPEG
 
 ## 21 Things Before 21
+- ASIN: B0HS67CHNG
+- Amazon Link: https://www.amazon.com/dp/B0HS67CHNG
 - Cover image: images/books/book-003.JPEG
 
 ## Wild Nature Trivia
+- ASIN: B0HRXCRHRZ
+- Amazon Link: https://www.amazon.com/dp/B0HRXCRHRZ
 - Cover image: images/books/book-004.JPEG
 
 ## Thriving Indoors
+- ASIN: B0HRSV7M4R
+- Amazon Link: https://www.amazon.com/dp/B0HRSV7M4R
 - Cover image: images/books/book-005.JPEG
 
 ## My First ABC-123 Coloring Book
@@ -51,5 +61,5 @@ Machine-readable catalog: https://sudeene09.github.io/data/books.json
 
 ## Office Notes Book
 - ASIN: B0HRFV3LH2
-- Amazon Link: https://a.co/d/0gGfLwjQ
+- Amazon Link: https://www.amazon.com/dp/B0HRFV3LH2
 - Cover image: images/books/book-012.JPEG
