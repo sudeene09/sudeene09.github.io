@@ -50,4 +50,6 @@ Machine-readable catalog: https://sudeene09.github.io/data/books.json
 - Cover image: images/books/book-011.JPEG
 
 ## Office Notes Book
+- ASIN: B0HRFV3LH2
+- Amazon Link: https://a.co/d/0gGfLwjQ
 - Cover image: images/books/book-012.JPEG
