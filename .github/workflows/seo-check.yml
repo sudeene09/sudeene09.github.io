@@ -1,15 +1,18 @@
-name: SEO Check
+name: SEO Audit
 
 on:
   push:
+    branches:
+      - main
   pull_request:
-  workflow_dispatch:
+    branches:
+      - main
 
 permissions:
   contents: read
 
 jobs:
-  seo-check:
+  audit-seo:
     runs-on: ubuntu-latest
 
     steps:
@@ -19,75 +22,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.x"
+          python-version: "3.12"
 
-      - name: Run basic SEO checks
-        run: |
-          python - <<'PY'
-          import pathlib
-          import re
-          import sys
-
-          extensions = {".html", ".htm"}
-          files = sorted(
-              path for path in pathlib.Path(".").rglob("*")
-              if path.is_file()
-              and path.suffix.lower() in extensions
-              and ".git" not in path.parts
-              and "node_modules" not in path.parts
-          )
-
-          if not files:
-              print("No HTML files found; skipping SEO checks.")
-              sys.exit(0)
-
-          errors = []
-
-          for path in files:
-              text = path.read_text(encoding="utf-8", errors="replace")
-              lower = text.lower()
-
-              if not re.search(r"<title(?:\s[^>]*)?>[^<]+</title>", lower, re.I | re.S):
-                  errors.append(f"{path}: missing or empty <title>")
-
-              if not re.search(r'<meta\b[^>]*\bname=["\']description["\'][^>]*\bcontent=["\'][^"\']+["\']', lower, re.I | re.S):
-                  errors.append(f"{path}: missing or empty meta description")
-
-              if not re.search(r"<h1(?:\s[^>]*)?>", lower, re.I):
-                  errors.append(f"{path}: missing <h1>")
-
-              if re.search(r'<html\b(?![^>]*\blang=)[^>]*>', lower, re.I):
-                  errors.append(f"{path}: missing lang attribute on <html>")
-
-              for match in re.finditer(r'<img\b[^>]*>', lower, re.I):
-                  tag = match.group(0)
-                  if not re.search(r'\balt=["\'][^"\']*["\']', tag, re.I):
-                      errors.append(f"{path}: image missing alt attribute")
-
-              for match in re.finditer(r'<a\b[^>]*href=["\']([^"\']*)["\']', lower, re.I):
-                  href = match.group(1).strip()
-                  if href.startswith(("http://", "https://", "mailto:", "tel:", "#", "javascript:")):
-                      continue
-
-                  target = href.split("#", 1)[0].split("?", 1)[0]
-                  if not target:
-                      continue
-
-                  resolved = (path.parent / target).resolve()
-                  if target.startswith("/"):
-                      resolved = (pathlib.Path.cwd() / target.lstrip("/")).resolve()
-
-                  if resolved.is_dir():
-                      resolved = resolved / "index.html"
-
-                  if not resolved.exists():
-                      errors.append(f"{path}: broken local link: {href}")
-
-          if errors:
-              print("SEO check failed:")
-              for error in errors:
-                  print(f"- {error}")
-              sys.exit(1)
-
-          print(f"SEO check passed for {len(files)} HTML file(s).")
-PY
+      - name: Run SEO audit script
+        run: python scripts/audit_seo.py
