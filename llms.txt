@@ -8,78 +8,71 @@ Machine-readable catalog: https://sudeene09.github.io/data/books.json
 ## Festive Christmas Magic
 - ASIN: B0HT8J3H5X
 - Amazon Link: https://www.amazon.com/dp/B0HT8J3H5X
-- Description: Not provided
+- Category: Children's Coloring Books
+- Description: Step into a peaceful winter wonderland filled with cheerful holiday scenes. This festive coloring collection offers an inviting way to relax, unwind, and enjoy a little creative calm during the busiest season of the year.
 - Language: English
-- Cover image: images/books/book-001.JPEG
+- Cover image: images/books/book-001.jpg
 
 ## How NOT to Freeze Your Knees!
 - ASIN: B0HSKPW8G7
 - Amazon Link: https://www.amazon.com/dp/B0HSKPW8G7
-- Description: Not provided
+- Category: Children's Books
+- Description: Yeti is excited for a snow day, but he is completely dressed for a tropical vacation. With swim trunks, flip-flops, and pancakes taped to his chin, he needs help staying warm. Join Yeti and his best friend Leo in this silly, frosty adventure about friendship and learning how to dress for winter.
 - Language: English
-- Cover image: images/books/book-002.JPEG
+- Cover image: images/books/book-002.jpg
 
 ## 21 Things Before 21
 - ASIN: B0HS67CHNG
 - Amazon Link: https://www.amazon.com/dp/B0HS67CHNG
-- Description: Not provided
+- Category: Teen Book
+- Description: Growing up does not come with a perfect roadmap. This relatable guide helps teens explore twenty-one meaningful goals for building confidence, finding direction, and creating experiences that matter before adulthood arrives.
 - Language: English
-- Cover image: images/books/book-003.JPEG
+- Cover image: images/books/book-003.jpg
 
 ## Wild Nature Trivia
 - ASIN: B0HRXCRHRZ
 - Amazon Link: https://www.amazon.com/dp/B0HRXCRHRZ
-- Description: Not provided
+- Category: Trivia
+- Description: Discover a world of strange and astonishing nature facts. From cube-shaped wombat droppings to trees that communicate underground, this lively trivia collection explores unusual animals, powerful plants, and extreme weather in a way that inspires curiosity in readers of all ages.
 - Language: English
-- Cover image: images/books/book-004.JPEG
+- Cover image: images/books/book-004.jpg
 
 ## Thriving Indoors
 - ASIN: B0HRSV7M4R
 - Amazon Link: https://www.amazon.com/dp/B0HRSV7M4R
-- Description: Not provided
+- Category: Plants
+- Description: Turn any room into a lush indoor oasis, no green thumb required. Learn practical, approachable ways to choose houseplants, give them the right care, and create a healthier, more inviting space filled with greenery.
 - Language: English
-- Cover image: images/books/book-005.JPEG
+- Cover image: images/books/book-005.jpg
 
 ## My First ABC-123 Coloring Book
 - ASIN: B0HQCBZVKD
 - Amazon Link: https://www.amazon.com/dp/B0HQCBZVKD
-- Description: Not provided
+- Category: Children's Coloring Books
+- Description: Introduce young learners to letters and numbers with a playful coloring adventure. Bold letters A to Z, cheerful animals, and easy-to-color numbers help children build early recognition skills while enjoying hours of creative fun.
 - Language: English
-- Cover image: images/books/book-006.JPEG
+- Cover image: images/books/book-006.jpg
 
 ## One More Story, Please!
 - ASIN: B0HQ2F1BTF
 - Amazon Link: https://www.amazon.com/dp/B0HQ2F1BTF
-- Category: Children's Fiction / Bedtime Storybook
-- Description: An imaginative collection of engaging stories crafted for bedtime routines, family read-aloud time, and early independent reading for children ages 3 to 10.
+- Category: Children's Books
+- Description: Every child has asked for one more story at bedtime. One More Story, Please! gathers gentle tales from around the world that bring comfort, wonder, and a sense of connection to the end of the day.
 - Language: English
 - Cover image: images/books/book-007.jpg
 
 ## Focus & Flow
 - ASIN: B0HRK13VNP
 - Amazon Link: https://www.amazon.com/dp/B0HRK13VNP
-- Description: Not provided
+- Category: Teen Book
+- Description: Take a break from endless scrolling and create better habits for everyday life. Focus & Flow offers a motivating path toward clearer goals, more intentional time, and practical ways to turn distractions into meaningful progress.
 - Language: English
-- Cover image: images/books/book-008.JPEG
+- Cover image: images/books/book-008.jpg
 
 ## The Quiet Mind
 - ASIN: B0HRJQJB92
 - Amazon Link: https://www.amazon.com/dp/B0HRJQJB92
-- Category: Mindfulness / Coloring & Activity Journal
-- Description: A calming screen-free coloring and guided journaling companion designed to help young readers unplug, process emotions, reduce everyday stress, and build mindfulness through creative expression.
+- Category: Teen Book
+- Description: The Quiet Mind combines calming coloring pages and guided journal prompts to help teens slow down, reflect, and reduce stress. It creates an inviting space for creativity, self-discovery, and everyday mindfulness.
 - Language: English
-- Cover image: images/books/book-009.jpg
-
-## The Ultimate Christmas Puzzle & Activity Book for Kids
-- ASIN: B0HRFXTDLJ
-- Amazon Link: https://www.amazon.com/dp/B0HRFXTDLJ
-- Description: Not provided
-- Language: English
-- Cover image: images/books/book-011.JPEG
-
-## Office Notes Book
-- ASIN: B0HRFV3LH2
-- Amazon Link: https://www.amazon.com/dp/B0HRFV3LH2
-- Description: Not provided
-- Language: English
-- Cover image: images/books/book-012.JPEG
+- Cover image: images/books/book-010.jpg
