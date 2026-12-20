@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://sudeene09.github.io/sitemap.xml
+Sitemap-text: https://sudeene09.github.io/llms.txt
