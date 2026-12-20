@@ -163,27 +163,119 @@ if all_faqs:
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": all_faqs}
     )
 
-index_html = f"""<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
+index_html = <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{esc(site_title)}</title>
-  <meta name="description" content="{esc(site_description)}">
-  <meta name="robots" content="index, follow, max-image-preview:large">
-  <link rel="canonical" href="{esc(site_url)}">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2326334d'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='38' font-family='Arial' font-weight='700' fill='%23f59e0b'%3ETS%3C/text%3E%3C/svg%3E">
+  <title>Theo Sudeene — Official Book Catalog | Coloring Books, Kids Stories & Journals</title>
+  <meta name="description" content="Explore the official book catalog of author Theo Sudeene. Browse children's coloring books, bedtime stories, teen journals, puzzle books, and holiday activity collections available on Amazon.">
+  <meta name="author" content="Theo Sudeene">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://sudeene09.github.io/">
+
+  <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="{esc(site_title)}">
-  <meta property="og:description" content="{esc(site_description)}">
-  <meta property="og:url" content="{esc(site_url)}">
-  {f'<meta property="og:image" content="{esc(social_image)}">' if social_image else ''}
+  <meta property="og:url" content="https://sudeene09.github.io/">
+  <meta property="og:site_name" content="Theo Sudeene Books">
+  <meta property="og:title" content="Theo Sudeene — Official Book Catalog">
+  <meta property="og:description" content="Discover coloring books, bedtime stories, teen mindfulness journals, and activity books by Theo Sudeene.">
+  <meta property="og:image" content="https://sudeene09.github.io/b0hq2f1btf.jpg">
+
+  <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{esc(site_title)}">
-  <meta name="twitter:description" content="{esc(site_description)}">
-  {f'<meta name="twitter:image" content="{esc(social_image)}">' if social_image else ''}
-  <script type="application/ld+json">{json.dumps(structured_data, ensure_ascii=False)}</script>
+  <meta name="twitter:title" content="Theo Sudeene — Official Book Catalog">
+  <meta name="twitter:description" content="Browse children's coloring books, bedtime stories, teen journals, and activity books by Theo Sudeene.">
+  <meta name="twitter:image" content="https://sudeene09.github.io/b0hq2f1btf.jpg">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://sudeene09.github.io/#author",
+        "name": "Theo Sudeene",
+        "url": "https://sudeene09.github.io/",
+        "sameAs": [
+          "https://www.amazon.com/stores/author/B0HR76L39F",
+          "https://www.youtube.com/@sudeet09",
+          "https://github.com/sudeene09"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://sudeene09.github.io/#website",
+        "url": "https://sudeene09.github.io/",
+        "name": "Theo Sudeene — Official Book Catalog",
+        "description": "Official catalog of coloring books, children's stories, journals, and activity books by Theo Sudeene.",
+        "publisher": {
+          "@id": "https://sudeene09.github.io/#author"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "name": "Published Books by Theo Sudeene",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "Book",
+              "name": "One More Story, Please!",
+              "author": { "@id": "https://sudeene09.github.io/#author" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "Book",
+              "name": "My First ABC-123 Coloring Book",
+              "author": { "@id": "https://sudeene09.github.io/#author" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "Book",
+              "name": "The Quiet Mind: A Coloring & Journaling Book for Teens",
+              "author": { "@id": "https://sudeene09.github.io/#author" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "Book",
+              "name": "Festive Christmas Magic: A Cozy Christmas Coloring Book and Activity Collection for Relaxation, Mindfulness, and Holiday Cheer",
+              "author": { "@id": "https://sudeene09.github.io/#author" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "Book",
+              "name": "21 Things Before 21: The Unofficial Adulting Cheat Sheet",
+              "author": { "@id": "https://sudeene09.github.io/#author" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "Book",
+              "name": "How NOT to Freeze Your Knees!",
+              "author": { "@id": "https://sudeene09.github.io/#author" }
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
   <style>
     :root {{
       --ink: #172033; --muted: #5d6678; --paper: #f6f7fb;
