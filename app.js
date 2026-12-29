@@ -97,7 +97,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const formatsHtml =
         Array.isArray(book.format) && book.format.length > 0
-          ? `<div class="format-tags">${book.format.map((format) => `<span class="format-tag">${escapeHtml(format)}</span>`).join("")}</div>`
+          ? `<div class="format-tags" aria-label="Formats">${book.format.map((format) => `<span class="format-tag">${escapeHtml(format)}</span>`).join(" ")}</div>`
+          : "";
+
+      const keywordsHtml =
+        Array.isArray(book.keywords) && book.keywords.length > 0
+          ? `<ul class="format-tags" aria-label="Keywords" style="list-style:none;">${book.keywords.map((kw, idx) => `<li class="format-tag">${escapeHtml(kw)}${idx < book.keywords.length - 1 ? '<span class="sr-only">,</span>' : ""}</li>`).join(" ")}</ul>`
           : "";
 
       card.innerHTML = `
@@ -117,6 +122,7 @@ document.addEventListener("DOMContentLoaded", () => {
           <h2 class="card-title">${escapeHtml(book.title)}</h2>
           <p class="card-desc">${escapeHtml(book.description)}</p>
           ${formatsHtml}
+          ${keywordsHtml}
           <div class="card-actions">
             <button type="button" class="btn btn-outline details-btn" data-id="${escapeHtml(book.id)}">Details</button>
             <a href="${escapeHtml(book.amazon_url)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Amazon</a>

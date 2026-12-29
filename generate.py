@@ -74,6 +74,14 @@ for position, book in enumerate(books, start=1):
     identifier = (
         f'<meta itemprop="identifier" content="{esc(asin)}">' if asin else ""
     )
+    keywords = book.get("keywords") or legacy.get("keywords") or []
+    keywords_html = (
+        '<ul class="tags" aria-label="Keywords" style="list-style:none;padding:0;">'
+        + " ".join(f'<li class="tag">{esc(kw)}</li>' for kw in keywords)
+        + "</ul>"
+        if keywords
+        else ""
+    )
     cards.append(
         f"""
     <article class="book-card" itemscope itemtype="https://schema.org/Book">
@@ -92,6 +100,7 @@ for position, book in enumerate(books, start=1):
           <dt>Language</dt>
           <dd itemprop="inLanguage">{language_display}</dd>
         </dl>
+        {keywords_html}
         <div class="faq-list">{faq_items}</div>
         {amazon_link}
         {identifier}
@@ -317,7 +326,7 @@ index_html = <meta charset="UTF-8">
     .book-data dt {{ font-weight: 800; }}
     .book-data dd {{ margin: 0; min-width: 0; overflow-wrap: anywhere; }}
     .book-data dd a {{ color: #1d4ed8; }}
-    .tags {{ margin: 14px 0 18px; }}
+    .tags {{ list-style: none; padding: 0; margin: 14px 0 18px; }}
     .tag {{ display: inline-block; margin: 0 6px 6px 0; padding: 4px 9px; border-radius: 999px; background: #eef2ff; color: #3730a3; font-size: 0.78rem; }}
     .faq-list {{ display: grid; gap: 8px; margin: 18px 0; }}
     .faq-item {{ background: #f4f6f9; border-radius: 8px; padding: 12px 14px; }}
