@@ -230,7 +230,9 @@ index_html = <meta charset="UTF-8">
             "item": {
               "@type": "Book",
               "name": "One More Story, Please!",
-              "author": { "@id": "https://sudeene09.github.io/#author" }
+              "author": { "@id": "https://sudeene09.github.io/#author" },
+              "identifier": "B0HQ2F1BTF",
+              "url": "https://www.amazon.com/dp/B0HQ2F1BTF"
             }
           },
           {
@@ -239,7 +241,10 @@ index_html = <meta charset="UTF-8">
             "item": {
               "@type": "Book",
               "name": "My First ABC-123 Coloring Book",
-              "author": { "@id": "https://sudeene09.github.io/#author" }
+              "alternateName": "My First ABC & 123 Coloring Book",
+              "author": { "@id": "https://sudeene09.github.io/#author" },
+              "identifier": "B0HQCBZVKD",
+              "url": "https://www.amazon.com/dp/B0HQCBZVKD"
             }
           },
           {
@@ -248,7 +253,9 @@ index_html = <meta charset="UTF-8">
             "item": {
               "@type": "Book",
               "name": "The Quiet Mind: A Coloring & Journaling Book for Teens",
-              "author": { "@id": "https://sudeene09.github.io/#author" }
+              "author": { "@id": "https://sudeene09.github.io/#author" },
+              "identifier": "[REPLACE_WITH_QUIET_MIND_ASIN]",
+              "url": "https://www.amazon.com/stores/author/B0HR76L39F"
             }
           },
           {
