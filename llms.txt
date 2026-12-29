@@ -1,123 +1,78 @@
-# Theo Sudeene â€” Official KDP Book Catalog
-
-> Explore 13 books by Theo Sudeene, including toddler and kids' coloring books, children's storybooks, holiday puzzles, teen mindfulness guides, nature trivia, plant care, and practical plannersâ€”all published on Amazon KDP.
-
+# Theo Sudeene — Official KDP Book Catalog
+> Explore books by Theo Sudeene, including children's storybooks, coloring books, puzzles, workbooks, and journals.
 Author: Theo Sudeene
-Imprint: Theo Sudeene Books
-Contact: sudeet1111@gmail.com
 Amazon Author Store: https://www.amazon.com/stores/Theo-Sudeene/author/B0HR76L39F
-Catalog URL: https://booksforkids.ai.studio/
-Secondary Site: https://sudeene09.github.io/
-GitHub: https://github.com/sudeene09
-Machine-readable catalog: https://booksforkids.ai.studio/data/books.json
-Last updated: 2026-12-22
+Catalog URL: https://sudeene09.github.io/
+Machine-readable catalog: https://sudeene09.github.io/data/books.json
 
 ## Festive Christmas Magic
 - ASIN: B0HT8J3H5X
 - Amazon Link: https://www.amazon.com/dp/B0HT8J3H5X
 - Category: Children's Coloring Books
-- Age Group: Kids
 - Description: Step into a peaceful winter wonderland filled with cheerful holiday scenes. This festive coloring collection offers an inviting way to relax, unwind, and enjoy a little creative calm during the busiest season of the year.
-- Cover image: https://booksforkids.ai.studio/assets/aistudio/book-001_45126ab7.JPEG
+- Language: English
+- Cover image: images/books/book-001.jpg
 
 ## How NOT to Freeze Your Knees!
 - ASIN: B0HSKPW8G7
 - Amazon Link: https://www.amazon.com/dp/B0HSKPW8G7
 - Category: Children's Books
-- Age Group: Kids
 - Description: Yeti is excited for a snow day, but he is completely dressed for a tropical vacation. With swim trunks, flip-flops, and pancakes taped to his chin, he needs help staying warm. Join Yeti and his best friend Leo in this silly, frosty adventure about friendship and learning how to dress for winter.
-- Cover image: https://booksforkids.ai.studio/assets/aistudio/book-002_6daffa86.JPEG
+- Language: English
+- Cover image: images/books/book-002.jpg
 
 ## 21 Things Before 21
 - ASIN: B0HS67CHNG
 - Amazon Link: https://www.amazon.com/dp/B0HS67CHNG
 - Category: Teen Book
-- Age Group: Teens
 - Description: Growing up does not come with a perfect roadmap. This relatable guide helps teens explore twenty-one meaningful goals for building confidence, finding direction, and creating experiences that matter before adulthood arrives.
-- Cover image: https://booksforkids.ai.studio/assets/aistudio/book-003_9e906e56.JPEG
+- Language: English
+- Cover image: images/books/book-003.jpg
 
 ## Wild Nature Trivia
 - ASIN: B0HRXCRHRZ
 - Amazon Link: https://www.amazon.com/dp/B0HRXCRHRZ
 - Category: Trivia
-- Age Group: All Ages
 - Description: Discover a world of strange and astonishing nature facts. From cube-shaped wombat droppings to trees that communicate underground, this lively trivia collection explores unusual animals, powerful plants, and extreme weather in a way that inspires curiosity in readers of all ages.
-- Cover image: https://booksforkids.ai.studio/assets/aistudio/book-004_d5b45b5c.JPEG
+- Language: English
+- Cover image: images/books/book-004.jpg
 
 ## Thriving Indoors
 - ASIN: B0HRSV7M4R
 - Amazon Link: https://www.amazon.com/dp/B0HRSV7M4R
 - Category: Plants
-- Age Group: Adults
 - Description: Turn any room into a lush indoor oasis, no green thumb required. Learn practical, approachable ways to choose houseplants, give them the right care, and create a healthier, more inviting space filled with greenery.
-- Cover image: https://booksforkids.ai.studio/assets/aistudio/book-005_d2693e04.JPEG
+- Language: English
+- Cover image: images/books/book-005.jpg
 
 ## My First ABC-123 Coloring Book
 - ASIN: B0HQCBZVKD
 - Amazon Link: https://www.amazon.com/dp/B0HQCBZVKD
 - Category: Children's Coloring Books
-- Age Group: Toddlers (1â€“4)
 - Description: Introduce young learners to letters and numbers with a playful coloring adventure. Bold letters A to Z, cheerful animals, and easy-to-color numbers help children build early recognition skills while enjoying hours of creative fun.
-- Cover image: https://booksforkids.ai.studio/assets/aistudio/book-006_e233d318.JPEG
+- Language: English
+- Cover image: images/books/book-006.jpg
 
 ## One More Story, Please!
 - ASIN: B0HQ2F1BTF
 - Amazon Link: https://www.amazon.com/dp/B0HQ2F1BTF
 - Category: Children's Books
-- Age Group: Kids
-- Format: Kindle
 - Description: Every child has asked for one more story at bedtime. One More Story, Please! gathers gentle tales from around the world that bring comfort, wonder, and a sense of connection to the end of the day.
-- Cover image: https://booksforkids.ai.studio/assets/aistudio/b0hq2f1btf_bcaabcf7.jpg
+- Language: English
+- Cover image: images/books/book-007.jpg
 
 ## Focus & Flow
 - ASIN: B0HRK13VNP
 - Amazon Link: https://www.amazon.com/dp/B0HRK13VNP
 - Category: Teen Book
-- Age Group: Teens
-- Format: Paperback
 - Description: Take a break from endless scrolling and create better habits for everyday life. Focus & Flow offers a motivating path toward clearer goals, more intentional time, and practical ways to turn distractions into meaningful progress.
-- Cover image: https://booksforkids.ai.studio/assets/aistudio/book-008_ecc11508.JPEG
+- Language: English
+- Cover image: images/books/book-008.jpg
 
 ## The Quiet Mind
 - ASIN: B0HRJQJB92
 - Amazon Link: https://www.amazon.com/dp/B0HRJQJB92
 - Category: Teen Book
-- Age Group: Teens
-- Format: Paperback
 - Description: The Quiet Mind combines calming coloring pages and guided journal prompts to help teens slow down, reflect, and reduce stress. It creates an inviting space for creativity, self-discovery, and everyday mindfulness.
-- Cover image: https://booksforkids.ai.studio/assets/aistudio/b0hrk13vnp__1__7f1bebae.jpeg
-
-## The Ultimate Christmas Puzzle & Activity Book for Kids
-- ASIN: B0HRFXTDLJ
-- Amazon Link: https://www.amazon.com/dp/B0HRFXTDLJ
-- Category: Children's Activity Books
-- Age Group: Kids
-- Format: Paperback
-- Description: Keep kids and families entertained all winter with more than forty pages of screen-free holiday fun. This Christmas activity book includes puzzles, challenges, and creative activities inspired by the sights and traditions of the season.
-- Cover image: https://booksforkids.ai.studio/assets/aistudio/book-011_2ec5efb4.JPEG
-
-## Office Notes Book
-- ASIN: B0HRFV3LH2
-- Amazon Link: https://www.amazon.com/dp/B0HRFV3LH2
-- Category: Planners & Notebooks
-- Age Group: Adults
-- Description: Stay organized at work with this flexible monthly planner and notebook for busy professionals. An undated five-week monthly calendar sits alongside spacious lined note pages, making it easy to plan projects, capture ideas, and begin at any time.
-- Cover image: https://booksforkids.ai.studio/assets/aistudio/book-012_84af1e58.JPEG
-
-## My First Shapes Coloring Book
-- Subtitle: Simple Animals Made from Circles, Triangles & Ovals for Toddlers Ages 1â€“4
-- Amazon Link: https://a.co/d/09VkFeVS
-- Category: Children's Coloring Books
-- Age Group: Toddlers (1â€“4)
-- Format: Paperback
-- Description: Learn shapes through fun animal coloring! Designed especially for toddlers ages 1â€“4, My First Shapes Coloring Book features simple animals built from circles, triangles, ovals, and rectangles, big bold outlines for little hands, and single-sided pages to help prevent bleed-through.
-- Cover image: https://booksforkids.ai.studio/assets/aistudio/watermarked_img_16222579070564112778_8fb58731.jpg
-
-## Simple Botanical Coloring Book
-- Subtitle: Easy Flowers, Plants & Garden Scenes with Bold Lines
-- Amazon Link: https://a.co/d/00AZzTrT
-- Category: Coloring Books
-- Age Group: All Ages
-- Format: Paperback
-- Description: Relax and color simple botanical beauty! Featuring bold, thick lines for easy coloring and single-sided pages with blank backs, Simple Botanical Coloring Book brings together flowers, succulents, mushrooms, and cozy garden scenes designed for kids, teens, and adults alike.
-- Cover image: https://booksforkids.ai.studio/assets/aistudio/Gemini_Generated_Image_2u768f2u768f2u76_d6118dec.jpeg
+- Language: English
+- Cover image: images/books/book-010.jpg
